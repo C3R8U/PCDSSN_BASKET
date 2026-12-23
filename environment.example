@@ -1,0 +1,11 @@
+# Absolute paths for the dataset, model sources, and weights.
+export BASKET_ROOT=/data/BASKET
+export FEATURE_CACHE=/data/features
+export RUN_ROOT=/data/runs
+export ALPHAPOSE_ROOT=/opt/AlphaPose
+export ALPHA_PYTHON=/opt/pose/bin/python
+export POSE_CONFIG=/opt/AlphaPose/configs/coco/resnet/256x192_res50_lr1e-3_1x.yaml
+export POSE_WEIGHTS=/weights/fastpose_res50_coco.pth
+export REID_WEIGHTS=/weights/osnet_x1_0_market1501.pth
+export VIDEO_WEIGHTS=/weights/videomamba_m16_k400_f8_res224.pth
+export PYTHONPATH="/opt/BASKET/benchmarking/VideoMamba:${PYTHONPATH:-}"
